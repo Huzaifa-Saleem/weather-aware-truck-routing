@@ -84,6 +84,11 @@ Or with Docker:
 docker build -t truck-routing . && docker run -p 8000:8000 truck-routing
 ```
 
+### Deploy
+
+- **Vercel:** `vercel.json` builds the frontend to the CDN and runs Django as one Python function (`api/index.py`) behind `/api/*`. Run `vercel --prod` from the repo root.
+- **Docker** (Railway, Render, Fly): the image above serves both the API and the built app on `$PORT`.
+
 ## Tests
 
 ```bash

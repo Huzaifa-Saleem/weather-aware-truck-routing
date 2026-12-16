@@ -7,3 +7,5 @@ backend/staticfiles/
 .env
 .DS_Store
 .pytest_cache/
+
+.vercel
